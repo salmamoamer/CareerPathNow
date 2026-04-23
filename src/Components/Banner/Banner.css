@@ -1,0 +1,39 @@
+.banner{
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    text-align: center;
+    padding: 25px 0px;
+    margin-top: 0;
+    /* background: rgb(2,0,36);
+background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(47,150,161,1) 41%); */
+background: rgb(2,0,36);
+background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(28,213,234,1) 78%);
+}
+.banner h2{
+    color:black;
+    font-size: 60px;
+    margin: 20px 0px;
+    font-weight: bold;
+}
+.banner li{
+    background-color: var(--btn-color);
+    border: 1px solid var(--btn-color);
+    text-align: center;
+    color: white;
+    height: 50px;
+    width: 300px;
+    margin: 50px auto;
+    line-height: 50px;
+    border-radius: 8px;
+    font-size: 17px;
+    text-transform: uppercase;   
+}
+.banner li a{
+    color: white;
+    margin: 0px 10px;
+
+}
+.banner li a svg{
+margin-right: 10px;
+}

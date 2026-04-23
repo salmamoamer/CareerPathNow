@@ -1,0 +1,15 @@
+.right-side{
+    background: url('../assets/teams.jpg') center ;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    background-size: cover;
+    border-radius: 4px;
+    margin-top: 10px;
+ 
+}
+.right-side .overlay{
+    background-color:black;
+    opacity: 0.7;
+    padding: 15px;
+}

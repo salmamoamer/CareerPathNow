@@ -1,0 +1,47 @@
+footer img.footerlogo {
+  width: 150px;
+  height: 70px;
+}
+footer p {
+  color: var(--main-color);
+  font-size: 18px;
+}
+.footer-icon {
+  background-color: var(--sec-color);
+  border-radius: 5px;
+  width: 35px;
+  height: 30px;
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+.footer-icon svg {
+  margin-left: 8px;
+}
+
+.footer-text h4 {
+  color: var(--sec-color);
+  font-size: 20px;
+}
+.footer-text h5 {
+  color: var(--main-color);
+  font-size: 18px;
+  margin-top: 10px;
+}
+.footerLink {
+  color: var(--main-color);
+}
+ul li a {
+  color: var(--sec-color);
+}
+
+footer form input {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin: 10px 0px;
+  width: 100%;
+}
+footer form button {
+  width: 100%;
+  border: 1px solid;
+  border-radius: 5px;
+}
